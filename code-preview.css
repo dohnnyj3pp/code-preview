@@ -12,7 +12,7 @@ body {
         rgba(10,10,20,.95);
 
     border:
-        1px solid rgba(0,255,255,.25);
+        1px solid rgb(59, 2, 82);
 
     border-radius:15px;
 
@@ -43,7 +43,7 @@ body {
 
     border-radius:50%;
 
-    background:#ff4b81;
+    background:#fa7202;
 
 }
 
@@ -52,7 +52,7 @@ pre {
 
     padding:25px;
 
-    color:#00ffff;
+    color:#04810a;
 
     font-family:
     "Space Mono",
