@@ -1,0 +1,63 @@
+body {
+    background:#050509;
+}
+
+
+.editor {
+
+    width:700px;
+    height:400px;
+
+    background:
+        rgba(10,10,20,.95);
+
+    border:
+        1px solid rgba(0,255,255,.25);
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+
+.editor-bar {
+
+    height:35px;
+
+    display:flex;
+    gap:8px;
+
+    padding:10px;
+
+    background:
+        rgba(255,255,255,.05);
+
+}
+
+
+.editor-bar span {
+
+    width:10px;
+    height:10px;
+
+    border-radius:50%;
+
+    background:#ff4b81;
+
+}
+
+
+pre {
+
+    padding:25px;
+
+    color:#00ffff;
+
+    font-family:
+    "Space Mono",
+    monospace;
+
+    font-size:18px;
+
+}
